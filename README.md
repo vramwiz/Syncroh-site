@@ -6,21 +6,15 @@
 
 ## 最新リリース
 
-- リリース: [新旧朗1v2.3.6](https://github.com/vramwiz/Syncroh-site/releases/tag/v2.3.6)
-- ZIPダウンロード: [Syncroh.zip](https://github.com/vramwiz/Syncroh-site/releases/download/v2.3.6/Syncroh.zip)
-- EXEダウンロード: [Syncroh.exe](https://github.com/vramwiz/Syncroh-site/releases/download/v2.3.6/Syncroh.exe)
+- リリース: [GitHub Releases / Latest](https://github.com/vramwiz/Syncroh-site/releases/latest)
+- ZIPダウンロード: [Syncroh.zip](https://github.com/vramwiz/Syncroh-site/releases/latest/download/Syncroh.zip)
+- EXEダウンロード: [Syncroh.exe](https://github.com/vramwiz/Syncroh-site/releases/latest/download/Syncroh.exe)
 
 ## ダウンロード情報
 
-### Syncroh.zip
+バージョン、更新内容、ファイルサイズ、SHA256などの配布物にひもづく情報は、GitHub Releases 側で管理します。
 
-- サイズ: 1,667,358 bytes
-- SHA256: `FA657552EB3CB1739FCBD3E6C1ED84A5C38293E7068BC5922F924A6C5BFCB1DF`
-
-### Syncroh.exe
-
-- サイズ: 4,649,984 bytes
-- SHA256: `CF9ED44B03058ED3FD92A9894BCE62402E51BBAE294A5864EFB575812F2BBAEE`
+サイト側の `index.html` と `README.md` は最新版への固定リンクだけを持つため、通常のアップデートでは変更不要です。
 
 ## サイト構成
 
@@ -29,8 +23,8 @@
 
 ## 公開方法
 
-GitHub Pages では `index.html` を公開し、ダウンロードボタンは GitHub Releases の `v2.3.6` にあるアセットへリンクします。
+GitHub Pages では `index.html` を公開し、ダウンロードボタンは GitHub Releases の Latest アセットへリンクします。
 
 リリースページ:
 
-https://github.com/vramwiz/Syncroh-site/releases/tag/v2.3.6
+https://github.com/vramwiz/Syncroh-site/releases/latest
