@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新旧朗1 ダウンロード</title>
+  <meta name="description" content="新旧朗1の配布サイトです。最新版のZIPファイルをダウンロードできます。">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2630;
+      --muted: #64717f;
+      --line: #d7dee6;
+      --surface: #ffffff;
+      --soft: #f5f8fb;
+      --brand: #0c6b72;
+      --brand-dark: #064f55;
+      --accent: #b9472a;
+      --shadow: 0 18px 45px rgba(20, 38, 55, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, rgba(12, 107, 114, 0.12), transparent 34rem),
+        linear-gradient(180deg, #f9fbfd 0%, #eef4f7 100%);
+      color: var(--ink);
+      font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, system-ui, sans-serif;
+      line-height: 1.7;
+    }
+
+    .site-header {
+      border-bottom: 1px solid rgba(215, 222, 230, 0.8);
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(12px);
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .mark {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--brand), #2a8790);
+      color: white;
+      font-size: 20px;
+      box-shadow: 0 8px 18px rgba(12, 107, 114, 0.28);
+    }
+
+    .nav a {
+      color: var(--brand-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    main {
+      padding: 64px 0 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero-copy {
+      padding: 20px 0;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 660px;
+      margin: 22px 0 30px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 8px;
+      background: var(--brand);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 12px 24px rgba(12, 107, 114, 0.24);
+      transition: transform 150ms ease, background-color 150ms ease;
+    }
+
+    .button:hover {
+      background: var(--brand-dark);
+      transform: translateY(-1px);
+    }
+
+    .sub-action {
+      color: var(--brand-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .download-panel {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .panel-top {
+      min-height: 180px;
+      padding: 28px;
+      background:
+        linear-gradient(135deg, rgba(12, 107, 114, 0.92), rgba(6, 79, 85, 0.92)),
+        repeating-linear-gradient(135deg, rgba(255,255,255,0.18) 0 2px, transparent 2px 16px);
+      color: white;
+    }
+
+    .panel-top strong {
+      display: block;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .panel-top span {
+      display: block;
+      margin-top: 10px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .facts {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .facts li {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      gap: 16px;
+      padding: 16px 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .facts span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .facts b,
+    .facts code {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .section {
+      margin-top: 42px;
+      padding: 28px 0 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .note {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+      padding: 18px;
+    }
+
+    .note h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .note p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 28px 0 38px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 780px) {
+      main {
+        padding-top: 36px;
+      }
+
+      .hero,
+      .notes {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        padding: 14px 0;
+      }
+
+      .facts li {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">朗</div>
+        <span>新旧朗1</span>
+      </div>
+      <a href="files/Syncroh.zip" download>最新版をダウンロード</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <section class="hero-copy" aria-labelledby="title">
+        <p class="eyebrow">Windows 用配布版</p>
+        <h1 id="title">新旧朗1</h1>
+        <p class="lead">
+          新旧朗1の配布ページです。下のボタンからZIPファイルをダウンロードして、展開後に
+          <strong>Syncroh.exe</strong> を実行してください。
+        </p>
+        <div class="actions">
+          <a class="button" href="files/Syncroh.zip" download>Syncroh.zip をダウンロード</a>
+          <a class="sub-action" href="#details">ファイル情報を見る</a>
+        </div>
+      </section>
+
+      <aside class="download-panel" id="details" aria-label="ダウンロード情報">
+        <div class="panel-top">
+          <strong>Download Package</strong>
+          <span>ZIP形式で配布しています。</span>
+        </div>
+        <ul class="facts">
+          <li>
+            <span>ファイル名</span>
+            <b>Syncroh.zip</b>
+          </li>
+          <li>
+            <span>サイズ</span>
+            <b>1.59 MB</b>
+          </li>
+          <li>
+            <span>更新日</span>
+            <b>2025-10-27</b>
+          </li>
+          <li>
+            <span>SHA256</span>
+            <code>FA657552EB3CB1739FCBD3E6C1ED84A5C38293E7068BC5922F924A6C5BFCB1DF</code>
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="wrap section" aria-labelledby="usage">
+      <h2 id="usage">使い方</h2>
+      <div class="notes">
+        <article class="note">
+          <h3>1. ダウンロード</h3>
+          <p>このページのダウンロードボタンから <strong>Syncroh.zip</strong> を保存します。</p>
+        </article>
+        <article class="note">
+          <h3>2. 展開</h3>
+          <p>ZIPファイルを任意のフォルダに展開します。中には <strong>Syncroh.exe</strong> が入っています。</p>
+        </article>
+        <article class="note">
+          <h3>3. 起動</h3>
+          <p>展開した <strong>Syncroh.exe</strong> を実行して利用を開始します。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 新旧朗1</span>
+    </div>
+  </footer>
+</body>
+</html>
